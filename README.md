@@ -21,7 +21,13 @@
 
 I'm a student at the **University of Information Technology (UIT, VNU-HCM)** in Vietnam, currently working at **Bosch**.
 
-Most of my time goes into systems software, on-device speech pipelines (Vietnamese TTS, text normalization FSTs, ONNX export), and lightweight security/diagnostics CLIs published on npm.
+Most of my time goes into systems software, embedded robotics (ROS 2 / Nav2), on-device speech pipelines (Vietnamese TTS, text normalization FSTs, ONNX export), and lightweight security/diagnostics CLIs published on npm.
+
+---
+
+### Publications
+
+- **Phu Tran-Hoai**, Dai Tran-Phuoc, Chuong Dang-Le-Bao, Quan Le-Trung. *Lightweight Autonomous Exploration on Embedded Robots: A Benchmark with Nav2 and Explore-Lite.* **2025 RIVF International Conference on Computing and Communication Technologies (RIVF)**, pp. 1309-1314, IEEE, 2025. [[IEEE Xplore](https://ieeexplore.ieee.org/document/11365146)] [[DOI: 10.1109/RIVF68649.2025.11365146](https://doi.org/10.1109/RIVF68649.2025.11365146)]
 
 ---
 
